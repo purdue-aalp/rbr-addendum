@@ -1,0 +1,6 @@
+[run_env] scratch dir kept: /tmp/t1_slots_86galx0u
+rep 0 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 19 | open-start max 833 | first end 18272 last end 25805 | gap between successive ends: median 96 max 2144
+    spin: globaltimer end-of-spin - end 992..2144 ns
+    globaltimer: end-start per warp 7008..9888 ns vs clock 18266..25786 cycles; distinct start values 1, end values 26
+    ends sorted (cycles from first start): 18272 18337 18388 18439 18486 18558 18609 18660 18713 18763 18813 19057 19303 19565 19919 20205 20269 20655 20781 21072 21165 21328 21677 22253 22285 22509 22541 23023 23055 23565 23661 25805
+    TILT: 32 distinct t among 32 lane-0 rays, t 1.025801..1.025899

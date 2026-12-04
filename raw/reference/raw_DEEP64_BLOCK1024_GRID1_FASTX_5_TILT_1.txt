@@ -1,0 +1,10 @@
+# FASTX=5 TILT=1 DEEP=64 BLOCK=1024 GRID=1 REP=3 python3 bench/rt_slots/raw_slots.py
+rep 0 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 773 | first end 18203 last end 21346 | gap between successive ends: median 64 max 317
+    ends sorted (cycles from first start): 18203 18250 18315 18367 18417 18468 18520 18578 18629 18680 18732 18951 19141 19458 19489 19553 19745 20033 20290 20353 20513 20577 20609 20705 20801 20897 20929 20962 21025 21121 21251 21346
+    TILT: 32 distinct t among 32 lane-0 rays, t 1.025801..1.025899
+rep 1 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 773 | first end 18179 last end 21440 | gap between successive ends: median 64 max 576
+    ends sorted (cycles from first start): 18179 18226 18290 18343 18393 18444 18496 18555 18606 18658 18722 18910 19098 19293 19488 19584 20160 20192 20384 20416 20481 20576 20640 20736 20833 20928 20960 20992 21024 21056 21408 21440
+    TILT: 32 distinct t among 32 lane-0 rays, t 1.025801..1.025899
+rep 2 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 17 | open-start max 769 | first end 18287 last end 21319 | gap between successive ends: median 51 max 384
+    ends sorted (cycles from first start): 18287 18338 18388 18442 18493 18544 18616 18667 18717 18766 18816 19011 19279 19509 19687 20071 20295 20359 20391 20551 20647 20711 20743 20871 21032 21063 21095 21128 21159 21191 21223 21319
+    TILT: 32 distinct t among 32 lane-0 rays, t 1.025801..1.025899

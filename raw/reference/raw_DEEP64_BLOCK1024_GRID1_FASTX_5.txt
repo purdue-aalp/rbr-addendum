@@ -1,0 +1,7 @@
+# FASTX=5 DEEP=64 BLOCK=1024 GRID=1 REP=3 python3 bench/rt_slots/raw_slots.py
+rep 0 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 547 | first end 18124 last end 21319 | gap between successive ends: median 64 max 419
+    ends sorted (cycles from first start): 18124 18196 18246 18296 18346 18396 18446 18497 18547 18596 18647 18841 19003 19236 19655 19719 19751 20071 20103 20327 20424 20519 20583 20647 20679 20743 20839 20871 20999 21031 21161 21319
+rep 1 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 547 | first end 18105 last end 21232 | gap between successive ends: median 63 max 480
+    ends sorted (cycles from first start): 18105 18152 18214 18276 18329 18380 18452 18502 18553 18602 18653 18840 19028 19280 19440 19920 19984 20177 20240 20336 20432 20497 20528 20720 20784 20817 20848 20880 21008 21040 21170 21232
+rep 2 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 547 | first end 18155 last end 21235 | gap between successive ends: median 64 max 416
+    ends sorted (cycles from first start): 18155 18205 18257 18309 18363 18435 18485 18535 18585 18635 18685 18880 19148 19411 19507 19603 19667 20083 20275 20339 20371 20531 20563 20595 20627 20691 20787 20883 20947 21043 21107 21235

@@ -1,0 +1,8 @@
+out/
+optix_slots
+*.optixir
+raw/out/
+raw/toolchain/ttu_runner_link
+__pycache__/
+addendum/fig[0-9]_*/*.png
+addendum/fig[0-9]_*/*.pdf

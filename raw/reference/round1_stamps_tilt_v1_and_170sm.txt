@@ -1,0 +1,29 @@
+== a. one SM, DEEP=64 FASTX=5 TILT=1, 32 x 32 (lane 0 long, distinct direction per ray)
+rep 0 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 703 | first end 18277 last end 21279 | gap between successive ends: median 56 max 544
+    ends sorted (cycles from first start): 18277 18327 18380 18436 18508 18558 18610 18658 18708 18758 18808 19004 19271 19519 19583 19743 19775 20319 20416 20607 20671 20704 20737 20767 20895 20927 20991 21023 21087 21184 21217 21279
+    TILT: 32 distinct t among 32 lane-0 rays, t 1.025801..1.026579
+rep 1 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 703 | first end 18264 last end 21524 | gap between successive ends: median 52 max 320
+    ends sorted (cycles from first start): 18264 18324 18388 18440 18491 18542 18601 18652 18703 18754 18805 18993 19181 19376 19571 19891 20115 20148 20179 20339 20371 20403 20627 20659 20691 20723 20821 20853 21075 21107 21268 21524
+    TILT: 32 distinct t among 32 lane-0 rays, t 1.025801..1.026579
+== a'. same without TILT (the 2026-10-24 run, for reference)
+rep 0 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 547 | first end 18141 last end 21086 | gap between successive ends: median 51 max 576
+    ends sorted (cycles from first start): 18141 18201 18250 18297 18350 18401 18452 18512 18562 18612 18665 18837 19025 19245 19390 19966 20062 20286 20318 20382 20478 20638 20670 20702 20734 20766 20926 20958 20990 21022 21056 21086
+== b. one SM, DEEP=64 TILT=1, all lanes long, distinct directions (control: expect 4 batches of 8)
+    TILT: 32 distinct t among 32 lane-0 rays, t 1.025801..1.026579
+rep 1 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 597 | first end 27137 last end 85069 | gap between successive ends: median 382 max 14201
+    ends sorted (cycles from first start): 27137 27844 27894 27944 27994 28138 28346 28739 42935 43641 43952 44029 44427 45133 45498 59572 59771 60583 60682 61043 61498 62033 76234 76630 77336 77386 77768 78180 78381 84706 84915 85069
+    TILT: 32 distinct t among 32 lane-0 rays, t 1.025801..1.026579
+== c. 170 SMs, DEEP=64 FASTX=5 (both SMs of every TPC)
+rep 0 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 569 | first end 17716 last end 33140 | gap between successive ends: median 172 max 4693
+rep 0: 170 SMs, warps per SM 32..32, first end 16548..18859; per-SM span last end - first end: min 9825 median 15638 max 21247; SMs with span < 12000: 15, > 20000: 1
+rep 1 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 569 | first end 17705 last end 30345 | gap between successive ends: median 187 max 3042
+rep 1: 170 SMs, warps per SM 32..32, first end 16462..18637; per-SM span last end - first end: min 10053 median 15469 max 20085; SMs with span < 12000: 12, > 20000: 1
+== d. 170 SMs, DEEP=64 FASTX=5 TILT=1
+    TILT: 109 distinct t among 5440 lane-0 rays, t nan..nan
+rep 0: 170 SMs, warps per SM 32..32, first end 2312..19166; per-SM span last end - first end: min 3098 median 7552 max 22117; SMs with span < 12000: 169, > 20000: 1
+rep 1 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 850 | first end 18832 last end 27968 | gap between successive ends: median 128 max 2575
+    TILT: 109 distinct t among 5440 lane-0 rays, t nan..nan
+rep 1: 170 SMs, warps per SM 32..32, first end 2302..19096; per-SM span last end - first end: min 3410 median 7552 max 22223; SMs with span < 12000: 169, > 20000: 1
+== d'. 170 SMs, DEEP=64 all long (reference: batches)
+rep 0 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 448 | first end 26963 last end 139885 | gap between successive ends: median 467 max 17723
+rep 0: 170 SMs, warps per SM 32..32, first end 24845..27946; per-SM span last end - first end: min 93769 median 133294 max 137299; SMs with span < 12000: 0, > 20000: 170

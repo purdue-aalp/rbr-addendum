@@ -1,0 +1,28 @@
+== a2. one SM, DEEP=64 FASTX=5 TILT=1 (tilt v2)
+rep 0 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 773 | first end 18202 last end 21294 | gap between successive ends: median 53 max 448
+    ends sorted (cycles from first start): 18202 18253 18304 18357 18409 18458 18508 18562 18613 18664 18715 18915 19127 19371 19758 20206 20238 20302 20462 20494 20526 20718 20750 20815 20942 20974 21038 21070 21134 21166 21230 21294
+    TILT: 32 distinct t among 32 lane-0 rays, t 1.025801..1.025899
+== d2. 170 SMs, DEEP=64 FASTX=5 TILT=1 (tilt v2)
+rep 0 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 831 | first end 17934 last end 33244 | gap between successive ends: median 200 max 3191
+    TILT: 64 distinct t among 5440 lane-0 rays, t 1.025801..1.025999
+rep 0: 170 SMs, warps per SM 32..32, first end 16757..18919; per-SM span last end - first end: min 9774 median 15690 max 20958; SMs with span < 12000: 19, > 20000: 2
+rep 1 sm 0: 32 warps (32 hit) lanes=32 block=1024 | start spread 18 | open-start max 815 | first end 17908 last end 32173 | gap between successive ends: median 120 max 6410
+    TILT: 64 distinct t among 5440 lane-0 rays, t 1.025801..1.025999
+rep 1: 170 SMs, warps per SM 32..32, first end 16707..18810; per-SM span last end - first end: min 9698 median 15266 max 20267; SMs with span < 12000: 14, > 20000: 1
+== e. PM injection, one SM, DEEP=64 FASTX=5 TILT=1
+== block 1024 lanes 32
+Traceback (most recent call last):
+  File "/home/cavalosb/t1_ray_by_ray/bench/rt_slots/pm_series/fit.py", line 7, in <module>
+    rows = list(csv.reader(open(f"{d}/output_dev0_{s}.csv"))); hdr = [h.split('.')[0] for h in rows[0][:-2]]; rows = rows[1:]
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-1003/-home-cavalosb-t1-ray-by-ray/8e6a6196-e56d-4532-9adf-35d2b88115b7/scratchpad/pm/b1024_l32/output_dev0_1.csv'
+total 32176
+drwxrwxr-x 2 cavalosb cavalosb     4096 Oct 26 14:34 .
+drwxrwxr-x 3 cavalosb cavalosb     4096 Oct 26 14:34 ..
+-rw-rw-r-- 1 cavalosb cavalosb      687 Oct 26 14:34 cmd.sh
+-rw-rw-r-- 1 cavalosb cavalosb      109 Oct 26 14:34 log.csv
+-rw-rw-r-- 1 cavalosb cavalosb 10972692 Oct 26 14:34 output_0.csv
+-rw-rw-r-- 1 cavalosb cavalosb 21944488 Oct 26 14:34 output_1.csv
+-rw-rw-r-- 1 cavalosb cavalosb      696 Oct 26 14:34 probe.txt
+-rw-rw-r-- 1 cavalosb cavalosb     1268 Oct 26 14:34 run.sh
+-rw-rw-r-- 1 cavalosb cavalosb     2696 Oct 26 14:34 stdout.txt

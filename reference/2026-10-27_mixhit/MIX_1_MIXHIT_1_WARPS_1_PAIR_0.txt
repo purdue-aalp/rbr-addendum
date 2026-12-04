@@ -1,0 +1,4 @@
+# MIX=1 MIXHIT=1 WARPS=1 PAIR=0 DEEP=64 SM=0 LANES=32 ./optix_slots 2720 3
+rep 0 sm 0: 1 warps (1 hit) lanes=32 mix=1hit mode=traverse | (start,end,latency,lanes hit) sorted by end: (0,12666,12666,32)
+rep 1 sm 0: 1 warps (1 hit) lanes=32 mix=1hit mode=traverse | (start,end,latency,lanes hit) sorted by end: (0,9130,9130,32)
+rep 2 sm 0: 1 warps (1 hit) lanes=32 mix=1hit mode=traverse | (start,end,latency,lanes hit) sorted by end: (0,9227,9227,32)

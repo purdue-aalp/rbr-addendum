@@ -1,0 +1,18 @@
+rep 0 sm 0: 4 warps (4 hit) lanes=32 block=1024 | start spread 18 | open-start max 315 | first end 27239 last end 27599 | gap between successive ends: median 102 max 159
+    stamps (warp: start open st0 st7 go ld1 end), warp-index order: w0:11/326/426/1180/1433/26235/27338 w1:16/331/431/1212/1465/26309/27440 w2:18/333/442/1340/1529/26518/27599 w3:0/315/415/1050/1305/26175/27239
+    (start,open,end) sorted by end: (0,315,27239) (11,315,27338) (16,315,27440) (18,315,27599)
+rep 0 sm 1: 4 warps (4 hit) lanes=32 block=1024 | start spread 11 | open-start max 315 | first end 27321 last end 27647 | gap between successive ends: median 99 max 163
+    stamps (warp: start open st0 st7 go ld1 end), warp-index order: w0:11/326/456/1281/1514/26529/27484 w1:9/324/436/1313/1531/26465/27647 w2:0/315/415/1013/1278/26337/27321 w3:2/317/417/1249/1497/26401/27583
+    (start,open,end) sorted by end: (0,315,27321) (11,315,27484) (2,315,27583) (9,315,27647)
+rep 1 sm 0: 4 warps (4 hit) lanes=32 block=1024 | start spread 18 | open-start max 315 | first end 27395 last end 27779 | gap between successive ends: median 127 max 160
+    stamps (warp: start open st0 st7 go ld1 end), warp-index order: w0:11/326/426/1180/1433/26481/27652 w1:16/331/431/1212/1465/26545/27395 w2:18/333/442/1340/1529/26609/27779 w3:0/315/415/1050/1305/26447/27492
+    (start,open,end) sorted by end: (16,315,27395) (0,315,27492) (11,315,27652) (18,315,27779)
+rep 1 sm 1: 4 warps (4 hit) lanes=32 block=1024 | start spread 11 | open-start max 315 | first end 27283 last end 27731 | gap between successive ends: median 159 max 194
+    stamps (warp: start open st0 st7 go ld1 end), warp-index order: w0:11/326/456/1281/1514/26498/27731 w1:9/324/436/1313/1531/26374/27572 w2:0/315/415/1013/1278/26690/27477 w3:2/317/417/1249/1497/26308/27283
+    (start,open,end) sorted by end: (2,315,27283) (0,315,27477) (9,315,27572) (11,315,27731)
+rep 2 sm 0: 4 warps (4 hit) lanes=32 block=1024 | start spread 18 | open-start max 315 | first end 27334 last end 27834 | gap between successive ends: median 128 max 249
+    stamps (warp: start open st0 st7 go ld1 end), warp-index order: w0:11/326/426/1180/1433/26368/27834 w1:16/331/431/1212/1465/26304/27711 w2:18/333/442/1340/1529/26432/27583 w3:0/315/415/1050/1305/26240/27334
+    (start,open,end) sorted by end: (0,315,27334) (18,315,27583) (16,315,27711) (11,315,27834)
+rep 2 sm 1: 4 warps (4 hit) lanes=32 block=1024 | start spread 11 | open-start max 315 | first end 27282 last end 27782 | gap between successive ends: median 128 max 244
+    stamps (warp: start open st0 st7 go ld1 end), warp-index order: w0:11/326/456/1281/1514/26375/27782 w1:9/324/436/1313/1531/26247/27526 w2:0/315/415/1013/1278/26311/27654 w3:2/317/417/1249/1497/26183/27282
+    (start,open,end) sorted by end: (2,315,27282) (9,315,27526) (0,315,27654) (11,315,27782)
